@@ -1,0 +1,104 @@
+<div align="center">
+
+![Geetansh Patle — Curiosity. Code. Possibility.](assets/readme-banner.svg)
+
+### Ideas are interesting. Building them is better.
+
+An interactive home for my experiments in **AI, data, and automation** — sharing the work, the learning, and everything in between.
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE-THE_PORTFOLIO-c4f568?style=for-the-badge&labelColor=171b14)](https://geetansh-patle-portfolio.geetanshpatle2.chatgpt.site/) [![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=171b14)](https://www.linkedin.com/in/geetansh-patle/) [![GitHub](https://img.shields.io/badge/FOLLOW-GITHUB-f0f0e7?style=for-the-badge&logo=github&logoColor=white&labelColor=171b14)](https://github.com/Geetansh124)
+
+<sub>The hosted portfolio is currently private; access may require signing in.</sub>
+
+</div>
+
+---
+
+## `01` &nbsp; Hello, I'm Geetansh 👋
+
+I'm an emerging technologist based in the Greater Bhopal area, exploring how intelligent systems and thoughtful engineering can make ideas useful. I learn by building, experimenting, and improving each iteration.
+
+I'm an **AI / Machine Learning Intern at Nexvia Technologies**, working remotely on guided AI/ML projects and engineering workflows. My interests span machine learning, computer vision, language models, data visualization, and agentic AI.
+
+```text
+  QUESTION  →  EXPERIMENT  →  BUILD  →  LEARN  →  REPEAT
+     ✳             ◇            ▣         ↗          ∞
+```
+
+## `02` &nbsp; The portfolio experience ✨
+
+| | What you'll find |
+|:--|:--|
+| 🧭 **Introduction** | A bold, animated landing section with a personal portrait. |
+| 🧪 **Selected work** | Four projects with illustrated previews, technology tags, and repository links. |
+| 🌱 **About** | The person, interests, and approach behind the work. |
+| 🛤️ **Journey** | My Nexvia internship, courses, and learning milestones. |
+| 💬 **Connect** | A direct route to LinkedIn and GitHub. |
+
+The design includes responsive layouts, keyboard focus indicators, and reduced-motion support. Project card visuals are illustrations, not screenshots of the applications.
+
+## `03` &nbsp; Selected projects 🚀
+
+| | |
+|:--|:--|
+| **👁️ [Face Recognition System](https://github.com/Geetansh124/Face-Recognition-System-Project)**<br>Matches an uploaded face with a Bollywood celebrity using face detection, embeddings, and cosine similarity.<br><br>`Python` `TensorFlow` `VGGFace` `Streamlit` | **✳️ [Agent-Pilot](https://github.com/Geetansh124/Agent-Pilot)**<br>A document-grounded AI workspace combining retrieval, tool use, and graph-based agent workflows. **In development.**<br><br>`Next.js` `FastAPI` `LangGraph` `RAG` |
+| **⚡ [Transformer Next Word Predictor](https://github.com/Geetansh124/Transformer-Next-Word-Predictor)**<br>A decoder-only Transformer for next-word prediction and text generation, with an API and interactive interface.<br><br>`PyTorch` `Transformers` `FastAPI` `Streamlit` | **✈️ [AeroStat](https://github.com/Geetansh124/AeroStat-Real-time-Airfare-Price-Index)**<br>An airfare index dashboard prototype featuring route analysis and visualizations using **simulated data**.<br><br>`JavaScript` `HTML` `CSS` `SVG` |
+
+## `04` &nbsp; Built with 🛠️
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-structure-e34f26?style=for-the-badge&logo=html5&logoColor=white&labelColor=171b14) ![CSS3](https://img.shields.io/badge/CSS3-design-663399?style=for-the-badge&logo=css&logoColor=white&labelColor=171b14) ![JavaScript](https://img.shields.io/badge/JavaScript-interaction-f7df1e?style=for-the-badge&logo=javascript&logoColor=f7df1e&labelColor=171b14) ![SVG](https://img.shields.io/badge/SVG-graphics-ffb13b?style=for-the-badge&logo=svg&logoColor=white&labelColor=171b14)
+
+</div>
+
+The portfolio is a static site: no framework, build step, or package installation is required. Fonts are served by Google Fonts when available, with local fallbacks.
+
+## `05` &nbsp; Run it locally 💻
+
+Clone the repository and start a static server from the project directory:
+
+```bash
+git clone https://github.com/Geetansh124/geetansh-patle.git
+cd geetansh-patle
+python -m http.server 8000 --directory dist
+```
+
+Open **http://localhost:8000** in your browser. Python 3 is needed for this command; any static server serving `dist` will also work.
+
+<details>
+<summary><b>🗂️ Explore the project structure</b></summary>
+
+```text
+.
+├── assets/                  # README artwork
+├── dist/                    # Website files
+│   ├── index.html           # Content and page structure
+│   ├── styles.css           # Main visual system
+│   ├── projects.css         # Project card visuals
+│   ├── internship.css       # Current role styling
+│   ├── portrait.css         # Portrait styling
+│   ├── app.js               # Motion, scroll progress, and local time
+│   └── professional-office-portrait.png
+├── .openai/hosting.json     # Site hosting configuration
+├── LICENSE
+└── README.md
+```
+
+</details>
+
+## `06` &nbsp; Let's build something meaningful 🤝
+
+Have an idea, an opportunity, or something interesting to learn together? I'd love to connect.
+
+**[LinkedIn ↗](https://www.linkedin.com/in/geetansh-patle/)** &nbsp; · &nbsp; **[GitHub ↗](https://github.com/Geetansh124)**
+
+---
+
+<div align="center">
+
+Made with curiosity by **Geetansh Patle** &nbsp; ✳ &nbsp; Always a work in progress.
+
+<sub>Code distributed under the [Apache License 2.0](LICENSE).</sub>
+
+</div>
