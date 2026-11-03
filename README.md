@@ -39,10 +39,14 @@ The design includes responsive layouts, keyboard focus indicators, and reduced-m
 
 ## `03` &nbsp; Selected projects 🚀
 
-| | |
-|:--|:--|
-| **👁️ [Face Recognition System](https://github.com/Geetansh124/Face-Recognition-System-Project)**<br>Matches an uploaded face with a Bollywood celebrity using face detection, embeddings, and cosine similarity.<br><br>`Python` `TensorFlow` `VGGFace` `Streamlit` | **✳️ [Agent-Pilot](https://github.com/Geetansh124/Agent-Pilot)**<br>A document-grounded AI workspace combining retrieval, tool use, and graph-based agent workflows. **In development.**<br><br>`Next.js` `FastAPI` `LangGraph` `RAG` |
-| **⚡ [Transformer Next Word Predictor](https://github.com/Geetansh124/Transformer-Next-Word-Predictor)**<br>A decoder-only Transformer for next-word prediction and text generation, with an API and interactive interface.<br><br>`PyTorch` `Transformers` `FastAPI` `Streamlit` | **✈️ [AeroStat](https://github.com/Geetansh124/AeroStat-Real-time-Airfare-Price-Index)**<br>An airfare index dashboard prototype featuring route analysis and visualizations using **simulated data**.<br><br>`JavaScript` `HTML` `CSS` `SVG` |
+> A few ideas that made it out of my head and into code. Each illustration is a concept visual.
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/Geetansh124/Face-Recognition-System-Project"><img src="assets/project-face.svg" alt="Face Recognition System project illustration" width="100%"></a><h3>Face Recognition System</h3><p>Finds a Bollywood celebrity match using face detection, facial embeddings, and cosine similarity.</p><p><sub><b>Python · TensorFlow · VGGFace · Streamlit</b></sub></p><a href="https://github.com/Geetansh124/Face-Recognition-System-Project">Explore the project ↗</a></td><td width="50%" valign="top"><a href="https://github.com/Geetansh124/Agent-Pilot"><img src="assets/project-agent.svg" alt="Agent-Pilot project illustration" width="100%"></a><h3>Agent-Pilot</h3><p>Document-grounded AI workspace with retrieval, tool use, and graph-based agent workflows. In development.</p><p><sub><b>Next.js · FastAPI · LangGraph · RAG</b></sub></p><a href="https://github.com/Geetansh124/Agent-Pilot">Explore the project ↗</a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Geetansh124/Transformer-Next-Word-Predictor"><img src="assets/project-transformer.svg" alt="Transformer Next Word Predictor project illustration" width="100%"></a><h3>Transformer Next Word Predictor</h3><p>Decoder-only Transformer for next-word prediction and text generation with an API and interactive interface.</p><p><sub><b>PyTorch · Transformers · FastAPI · Streamlit</b></sub></p><a href="https://github.com/Geetansh124/Transformer-Next-Word-Predictor">Explore the project ↗</a></td><td width="50%" valign="top"><a href="https://github.com/Geetansh124/AeroStat-Real-time-Airfare-Price-Index"><img src="assets/project-aerostat.svg" alt="AeroStat project illustration" width="100%"></a><h3>AeroStat</h3><p>Airfare index dashboard prototype for route analysis and visualization using simulated data.</p><p><sub><b>JavaScript · HTML · CSS · SVG</b></sub></p><a href="https://github.com/Geetansh124/AeroStat-Real-time-Airfare-Price-Index">Explore the project ↗</a></td></tr>
+</table>
+
+<div align="center"><a href="https://github.com/Geetansh124"><b>✳ &nbsp; EXPLORE MORE ON GITHUB &nbsp; ↗</b></a></div>
 
 ## `04` &nbsp; Built with 🛠️
 
