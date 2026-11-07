@@ -6,9 +6,9 @@
 
 An interactive home for my experiments in **AI, data, and automation** — sharing the work, the learning, and everything in between.
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE-THE_PORTFOLIO-c4f568?style=for-the-badge&labelColor=171b14)](https://geetansh-patle-portfolio.geetanshpatle2.chatgpt.site/) [![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=171b14)](https://www.linkedin.com/in/geetansh-patle/) [![GitHub](https://img.shields.io/badge/FOLLOW-GITHUB-f0f0e7?style=for-the-badge&logo=github&logoColor=white&labelColor=171b14)](https://github.com/Geetansh124)
+[![Portfolio](https://img.shields.io/badge/EXPLORE-THE_PORTFOLIO-c4f568?style=for-the-badge&labelColor=171b14)](https://geetansh-patle-c397.onvoroa.com/) [![LinkedIn](https://img.shields.io/badge/CONNECT-LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=171b14)](https://www.linkedin.com/in/geetansh-patle/) [![GitHub](https://img.shields.io/badge/FOLLOW-GITHUB-f0f0e7?style=for-the-badge&logo=github&logoColor=white&labelColor=171b14)](https://github.com/Geetansh124)
 
-<sub>The hosted portfolio is currently private; access may require signing in.</sub>
+<sub>Live portfolio: <a href="https://geetansh-patle-c397.onvoroa.com/">geetansh-patle-c397.onvoroa.com</a></sub>
 
 </div>
 
