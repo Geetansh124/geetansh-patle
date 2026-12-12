@@ -19,6 +19,34 @@ function updateTime() {
 }
 updateTime(); setInterval(updateTime, 60000);
 
+const filterBar = document.querySelector('.project-filters');
+const projectCards = document.querySelectorAll('.featured-projects [data-category]');
+const filterButtons = filterBar.querySelectorAll('button');
+let selectedFilter = filterBar.querySelector('[aria-pressed="true"]');
+
+function alignFilterPill() {
+  filterBar.style.setProperty('--pill-width', selectedFilter.offsetWidth + 'px');
+  filterBar.style.setProperty('--pill-left', selectedFilter.offsetLeft + 'px');
+}
+
+for (const button of filterButtons) {
+  button.addEventListener('click', () => {
+    selectedFilter.setAttribute('aria-pressed', 'false');
+    selectedFilter = button;
+    button.setAttribute('aria-pressed', 'true');
+    const category = button.dataset.filter;
+    for (const card of projectCards) {
+      card.hidden = category !== 'all' && !card.dataset.category.split(' ').includes(category);
+    }
+    alignFilterPill();
+    updateProgress();
+  });
+}
+filterBar.hidden = false;
+alignFilterPill();
+if ('ResizeObserver' in window) new ResizeObserver(alignFilterPill).observe(filterBar);
+document.fonts.ready.then(alignFilterPill);
+
 const spotlightMedia = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
 for (const card of document.querySelectorAll('.featured-projects .card')) {
   card.addEventListener('pointermove', event => {

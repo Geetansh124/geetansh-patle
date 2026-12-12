@@ -27,3 +27,41 @@
     opacity: 1;
   }
 }
+/* Sliding selection inspired by Honest UI's Animated Tabs on 21st.dev. */
+.project-filters {
+  position: relative;
+  display: inline-flex;
+  isolation: isolate;
+  padding: 4px;
+  margin-bottom: 24px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+}
+.project-filters[hidden], .featured-projects .card[hidden] { display: none; }
+.project-filters::before {
+  content: "";
+  position: absolute;
+  inset: 4px auto 4px 0;
+  width: var(--pill-width, 0);
+  transform: translateX(var(--pill-left, 0));
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(110deg, #adc5ff, #c4a2ff);
+}
+.project-filters button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  border-radius: inherit;
+  padding: 0 clamp(10px, 3vw, 19px);
+  min-height: 44px;
+  font: 600 .875rem var(--heading);
+  cursor: pointer;
+}
+.project-filters button[aria-pressed="true"] { color: var(--bg); }
+.project-filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .project-filters::before { transition: transform 220ms ease, width 220ms ease; }
+}
