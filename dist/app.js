@@ -18,3 +18,15 @@ function updateTime() {
   document.getElementById('time').textContent = new Intl.DateTimeFormat('en-GB', {timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date()) + ' IST / INDIA';
 }
 updateTime(); setInterval(updateTime, 60000);
+
+const spotlightMedia = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+for (const card of document.querySelectorAll('.featured-projects .card')) {
+  card.addEventListener('pointermove', event => {
+    if (!spotlightMedia.matches || event.pointerType === 'touch') return;
+    const bounds = card.getBoundingClientRect();
+    card.style.setProperty('--light-x', (event.clientX - bounds.left) + 'px');
+    card.style.setProperty('--light-y', (event.clientY - bounds.top) + 'px');
+    card.toggleAttribute('data-lit', true);
+  });
+  card.addEventListener('pointerleave', () => card.removeAttribute('data-lit'));
+}
