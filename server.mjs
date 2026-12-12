@@ -7,7 +7,8 @@ const types = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
-  '.png': 'image/png'
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg'
 };
 const assets = new Map();
 for (const file of await readdir(directory, { withFileTypes: true })) {

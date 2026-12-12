@@ -65,3 +65,19 @@
 @media (prefers-reduced-motion: no-preference) {
   .project-filters::before { transition: transform 220ms ease, width 220ms ease; }
 }
+.featured-projects .agroarth-feature:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  grid-column: 1 / -1;
+  border-color: #9574c9;
+  background: linear-gradient(115deg, #131827, #231b34);
+}
+.agroarth-preview { display: grid; align-items: center; padding: clamp(14px, 2vw, 30px); background: #191a2d; }
+.agroarth-preview img { display: block; width: 100%; height: auto; border-radius: 9px; box-shadow: 0 8px 24px #07091066; }
+.agroarth-feature .card-body { justify-content: center; }
+.agroarth-feature h3 { font-size: clamp(1.7rem, 3vw, 2.6rem); }
+.agroarth-feature .actions { margin-top: 12px; gap: 20px; flex-wrap: wrap; }
+.agroarth-feature .button { padding: 12px 18px; }
+@media (max-width: 700px) {
+  .featured-projects .agroarth-feature:not([hidden]) { grid-template-columns: 1fr; }
+}
