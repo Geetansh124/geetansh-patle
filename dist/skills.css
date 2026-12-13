@@ -2,6 +2,87 @@
   color: var(--accent);
 }
 
+.skills-intro {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.skills-copy p {
+  max-width: 440px;
+  color: var(--muted);
+  margin: 24px 0 0;
+}
+
+.skills-copy .landscape-explainer {
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.loss-landscape {
+  margin: 0;
+  min-width: 0;
+  background: radial-gradient(ellipse at 50% 35%, #562e722e, transparent 70%);
+}
+
+.loss-landscape canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.27;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.loss-landscape canvas:active {
+  cursor: grabbing;
+}
+
+.loss-landscape canvas:focus-visible,
+.terrain-controls button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.loss-landscape figcaption {
+  text-align: center;
+}
+
+.loss-landscape figcaption p {
+  color: var(--fg);
+  margin: 0 0 16px;
+  font-size: 14px;
+}
+
+.loss-landscape small {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.terrain-controls:not([hidden]) {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.terrain-controls button {
+  padding: 10px 16px;
+  min-height: 44px;
+  border-radius: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  color: var(--fg);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.terrain-controls button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -36,6 +117,11 @@
 }
 
 @media (max-width: 700px) {
+  .skills-intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
   .skills-grid {
     grid-template-columns: 1fr;
     gap: 24px;
