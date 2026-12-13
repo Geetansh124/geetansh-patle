@@ -18,7 +18,7 @@ An interactive home for my experiments in **AI, data, and automation** — shari
 
 I'm an emerging technologist based in the Greater Bhopal area, exploring how intelligent systems and thoughtful engineering can make ideas useful. I learn by building, experimenting, and improving each iteration.
 
-I'm an **AI / Machine Learning Intern at Nexvia Technologies**, working remotely on guided AI/ML projects and engineering workflows. My interests span machine learning, computer vision, language models, data visualization, and agentic AI.
+I completed my **AI / Machine Learning internship at Nexvia Technologies** on November 30, 2026. I worked remotely on guided AI/ML projects. My interests span machine learning, computer vision, language models, data visualization, and agentic AI.
 
 ```text
   QUESTION  →  EXPERIMENT  →  BUILD  →  LEARN  →  REPEAT
@@ -80,7 +80,7 @@ Open **http://localhost:8000** in your browser. Python 3 is needed for this comm
 │   ├── index.html           # Content and page structure
 │   ├── styles.css           # Main visual system
 │   ├── projects.css         # Project card visuals
-│   ├── internship.css       # Current role styling
+│   ├── internship.css       # Internship timeline styling
 │   ├── portrait.css         # Portrait styling
 │   ├── app.js               # Motion, scroll progress, and local time
 │   └── professional-office-portrait.png
