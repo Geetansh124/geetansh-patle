@@ -1,0 +1,49 @@
+.skills-section h2 span {
+  color: var(--accent);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 40px;
+  margin: 40px 0 0;
+}
+
+.skills-grid > div {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+
+.skills-grid dt {
+  font-family: var(--heading);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -.03em;
+}
+
+.skills-grid dd {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+@media (max-width: 1000px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 28px;
+  }
+
+  header nav {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+}
